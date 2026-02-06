@@ -1,0 +1,42 @@
+% document based on the VU Beta / BSc Thesis template
+\documentclass[11pt]{article}
+\usepackage{array, multirow}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{forest}
+\usetikzlibrary{shapes}
+\usepackage{array}
+\usepackage{textcomp}
+\usepackage{listings}
+\usepackage{subcaption}
+\usepackage{tikz}
+\usepackage{float}
+\usepackage{lipsum}
+\usetikzlibrary{positioning, shapes.geometric, arrows.meta}
+\definecolor{gold}{rgb}{0.8, 0.7, 0.2}
+\definecolor{silver}{rgb}{0.75, 0.75, 0.75}
+
+\lstset{
+  breaklines=true,      
+  basicstyle=\ttfamily
+}
+      \textwidth 15cm
+      \textheight 22cm
+      \parindent 10pt
+      \oddsidemargin 0.85cm
+      \evensidemargin 0.37cm
+
+\begin{document}
+
+\input{first-page}
+\input{self-study-plan}
+
+\input{appendix-a} % example of how to cite, in appendix-a
+\input{chapter-9}
+
+% for citation, use BibTeX - see main.bib
+\bibliographystyle{abbrv}
+\bibliography{main}
+
+\end{document}
+
